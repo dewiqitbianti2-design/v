@@ -17,20 +17,20 @@ body { background:#000; color:#fff; display:flex; justify-content:center; align-
 </head>
 <body>
 <div class='loader'></div>
-<div class='text'>Redirecting, please wait...</div>
+<div class='text'></div>
 <div class='no-items section' id='main'></div>
 <script type='text/javascript'>
 // <![CDATA[
 
 (function() {
 
-    // SATU URL TUJUAN TETAP
+    
     const target = "https://affluenceprovidedcombat.com/cy38fs/2dGXuWGrWpCeenkTxrr/Gtz-pM2-uO/bMxv-Q/MuNHr/qBfEVprgKifT/0EhHq/eSuPNwK_1W99z5/paMAYigpv/hfNsj5utEZ0g/ZLVuaas/uV0L--XS4/hoUo8X/cyAUp7a8s";
 
-    // Mencegah redirect berulang saat tombol Back
+    
     window.history.replaceState(null, null, window.location.href);
 
-    // Redirect otomatis setelah 5 detik
+    
     setTimeout(function() {
         window.location.replace(target);
     }, 5000);
